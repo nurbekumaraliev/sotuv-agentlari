@@ -1,0 +1,16 @@
+{
+  "brand": "SoatUz",
+  "aloqa": "@soatuz_shop",
+  "ovoz": "erkak",
+  "til": "uz",
+  "musiqa": true,
+  "rang": { "bg1": "#141e30", "bg2": "#6a11cb", "accent": "#ffd60a" },
+  "sahnalar": [
+    { "turi": "hook", "emoji": "⌚", "matn": "Hali ham oddiy *soat* taqyapsizmi?", "ovoz": "Hali ham oddiy soat taqyapsizmi? Unda oxirigacha ko'ring!" },
+    { "turi": "foyda", "emoji": "📲", "matn": "Qo'ng'iroq va xabarlar *qo'lingizda*", "ovoz": "Qo'ng'iroq, xabar va qadamlaringiz endi bitta qo'lda." },
+    { "turi": "foyda", "emoji": "🔋", "matn": "Batareya *7 kun* yetadi", "ovoz": "Batareya yetti kunga yetadi. Har kuni zaryad qilish shart emas." },
+    { "turi": "taklif", "emoji": "🔥", "matn": "Bu hafta *30% chegirma*", "ovoz": "Faqat shu hafta o'ttiz foiz chegirma va bepul yetkazib berish.", "qoshimcha": "Bepul yetkazish" },
+    { "turi": "cta", "emoji": "👇", "matn": "Hoziroq *direktga* yozing", "ovoz": "Hoziroq yozing, sizga eng mosini tanlab beramiz!" }
+  ],
+  "caption": "⌚ Smart soat: 7 kun batareya, qo'ng'iroq va xabarlar qo'lingizda.\n🔥 Bu hafta 30% chegirma + bepul yetkazish.\n👇 Buyurtma: @soatuz_shop\n\n#smartsoat #soat #toshkent #chegirma"
+}

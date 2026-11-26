@@ -1,0 +1,8 @@
+telethon>=1.36
+anthropic>=0.70
+edge-tts>=6.1
+pillow>=10.0
+numpy>=1.26
+imageio-ffmpeg>=0.5
+python-dotenv>=1.0
+requests>=2.31

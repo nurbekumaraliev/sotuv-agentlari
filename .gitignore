@@ -1,0 +1,14 @@
+# Maxfiy: kalitlar, Telegram sessiyasi, mijozlar ro'yxati
+.env
+.mahalliy/
+*.session
+*.session-journal
+
+# Foydalanuvchi fayllari
+/biznes.md
+/videolar/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
