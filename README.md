@@ -18,7 +18,7 @@
 Claude Code’ни очинг ва шунчаки ёзинг:
 
 ```
-https://github.com/nurbek10y-droid/sotuv-agentlari ni o'rnat
+https://github.com/nurbekumaraliev/sotuv-agentlari ni o'rnat
 ```
 
 Claude ҳаммасини ўзи қилади. Сиз фақат очилган ойнага **ўз маълумотларингизни** (Telegram коди ва бошқалар) киритасиз.
@@ -47,6 +47,6 @@ Claude Code’да шу папкани очиб, оддий сўз билан ё
 
 > Bu bo'lim Claude uchun. Foydalanuvchi "o'rnat" desa, shu qadamlarni bajar. Foydalanuvchi bilan **o'zbek kirill alifbosida** gaplash.
 
-1. Repo'ni foydalanuvchining hujjatlar papkasiga klonla: `git clone https://github.com/nurbek10y-droid/sotuv-agentlari` (Windows: `%USERPROFILE%\Documents\sotuv-agentlari`, Mac: `~/Documents/sotuv-agentlari`). `git` bo'lmasa, avval o'rnat (Windows: `winget install -e --id Git.Git`, Mac: `xcode-select --install`).
+1. Repo'ni foydalanuvchining hujjatlar papkasiga klonla: `git clone https://github.com/nurbekumaraliev/sotuv-agentlari` (Windows: `%USERPROFILE%\Documents\sotuv-agentlari`, Mac: `~/Documents/sotuv-agentlari`). `git` bo'lmasa, avval o'rnat (Windows: `winget install -e --id Git.Git`, Mac: `xcode-select --install`).
 2. Klonlangan papkadagi `CLAUDE.md` va `.claude/commands/sozlash.md` ni o'qi va `sozlash.md` dagi qadamlarni bajar (Python, kutubxonalar, sozlash oynasi, biznes ma'lumotlari).
 3. Oxirida foydalanuvchiga kirillda ayt: *"Кейинги сафар Claude Code’да `sotuv-agentlari` папкасини очинг. Шунда буйруқлар ишлайди."*
