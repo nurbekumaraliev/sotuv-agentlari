@@ -42,6 +42,32 @@ def hex_rgb(h, default):
     return default
 
 
+KIRILL = {"а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "yo", "ж": "j", "з": "z", "и": "i",
+          "й": "y", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o", "п": "p", "р": "r", "с": "s", "т": "t",
+          "у": "u", "ф": "f", "х": "x", "ц": "ts", "ч": "ch", "ш": "sh", "щ": "sh", "ъ": "'", "ы": "i", "ь": "",
+          "э": "e", "ю": "yu", "я": "ya", "ў": "o'", "қ": "q", "ғ": "g'", "ҳ": "h"}
+UNLI = set("аеёиоуэюяўАЕЁИОУЭЮЯЎ")
+
+
+def lotinla(matn):
+    """O'zbek kirill -> lotin (faqat ovoz uchun: o'zbekcha TTS kirillni o'qimaydi)."""
+    out, oldingi = [], ""
+    for ch in str(matn):
+        kichik = ch.lower()
+        if kichik in KIRILL:
+            if kichik == "е" and (not oldingi.isalpha() or oldingi in UNLI or oldingi in "ъьЪЬ"):
+                t = "ye"
+            else:
+                t = KIRILL[kichik]
+            if ch != kichik and t:
+                t = t[0].upper() + t[1:]
+            out.append(t)
+        else:
+            out.append(ch)
+        oldingi = ch
+    return "".join(out)
+
+
 def clamp(v, a=0.0, b=1.0):
     return max(a, min(b, v))
 
@@ -362,7 +388,7 @@ def yasash(json_fayl):
     ovoz_bor = True
     try:
         async def hammasi():
-            await asyncio.gather(*[_tts(sh.ovoz_matn, ovoz, tmp / f"v{i}.mp3")
+            await asyncio.gather(*[_tts(lotinla(sh.ovoz_matn) if til == "uz" else sh.ovoz_matn, ovoz, tmp / f"v{i}.mp3")
                                    for i, sh in enumerate(sahnalar) if sh.ovoz_matn])
         asyncio.run(hammasi())
     except Exception as e:

@@ -252,11 +252,11 @@ class Yadro:
         belgi = {"tg": "✈️", "ig": "📸", "wa": "💬"}[kanal]
         if r["holat"] == "buyurtma" and (kalit, buyurtma) not in self.ogohlantirilgan:
             self.ogohlantirilgan.add((kalit, buyurtma))
-            await self.egasiga(f"🔔 YANGI BUYURTMA! {belgi} {KANAL_NOMI[kanal]}\n👤 {ism} ({link})\n📦 {buyurtma or 'tafsilotlar chatda'}")
+            await self.egasiga(f"🔔 ЯНГИ БУЮРТМА! {belgi} {KANAL_NOMI[kanal]}\n👤 {ism} ({link})\n📦 {buyurtma or 'тафсилотлар чатда'}")
         if odam:
             pauza_qoy(kalit, PAUZA)
-            await self.egasiga(f"🙋 Mijozga sizning javobingiz kerak {belgi} {KANAL_NOMI[kanal]}: {ism} ({link})\n"
-                               f"💬 \"{(oxirgi_xabar or '')[:200]}\"\nAgent bu chatda {int(PAUZA / 3600)} soat jim turadi.")
+            await self.egasiga(f"🙋 Мижозга сизнинг жавобингиз керак {belgi} {KANAL_NOMI[kanal]}: {ism} ({link})\n"
+                               f"💬 «{(oxirgi_xabar or '')[:200]}»\nАгент бу чатда {int(PAUZA / 3600)} соат жим туради.")
 
 
 # ------------------------------------------------------------------ Telegram

@@ -2,7 +2,7 @@
 description: Biznes ma'lumotlarini kiritish yoki yangilash (sotuvchi va video shu yerdan oladi)
 ---
 
-`biznes.md` faylini to'ldirasan. AI sotuvchi mijozlarga **faqat shu fayldagi** ma'lumotlar asosida javob beradi, shuning uchun aniq bo'lishi muhim.
+`biznes.md` faylini to'ldirasan. Savollarni o'quvchiga **kirillda** ber va `biznes.md` ni ham **kirillda** yoz (sarlavhalar: «Маҳсулотлар ва нархлар», «Етказиб бериш» va hokazo). AI sotuvchi mijozlarga **faqat shu fayldagi** ma'lumotlar asosida javob beradi, shuning uchun aniq bo'lishi muhim.
 
 Agar `biznes.md` bor bo'lsa, uni o'qi va foydalanuvchidan nimani o'zgartirmoqchiligini so'ra.
 

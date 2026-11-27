@@ -1,52 +1,52 @@
-# 🚀 Sotuv Agentlari: Claude Code uchun 2 ta AI agent
+# 🚀 Сотув агентлари: Claude Code учун 2 та AI агент
 
-| | Agent | Nima qiladi |
+| | Агент | Нима қилади |
 |---|---|---|
-| 🎬 | **Video agent** | Istalgan mavzuda sotuv videosi yasaydi: 9:16, **o'zbekcha ovoz**, subtitr, animatsiya va musiqa bilan, mp4 formatda. Keyin **Telegram kanal, Instagram Reels va WhatsApp**'ga joylaydi |
-| 🤝 | **AI sotuvchi** | **Shaxsiy Telegram akkaunt, Instagram direkt va WhatsApp**'ga ulanadi va yozgan mijozlar bilan gaplashib sotadi. Buyurtma tushsa, sizga xabar beradi |
+| 🎬 | **Видео агент** | Исталган мавзуда сотув видеоси ясайди: 9:16, **ўзбекча овоз**, субтитр, анимация ва мусиқа билан, mp4 форматда. Кейин **Telegram канал, Instagram Reels ва WhatsApp**’га жойлайди |
+| 🤝 | **AI сотувчи** | **Шахсий Telegram аккаунт, Instagram директ ва WhatsApp**’га уланади ва ёзган мижозлар билан гаплашиб сотади. Буюртма тушса, сизга хабар беради |
 
-**Hammasi Claude ichida:** videoni ham, mijozlarga javobni ham Claude Code'ning o'zi, sizning obunangiz orqali yozadi. Siz buni Claude oynasida jonli ko'rib turasiz. Alohida API kalit shart emas.
+**Ҳаммаси Claude ичида:** видеони ҳам, мижозларга жавобни ҳам Claude Code’нинг ўзи, сизнинг обунангиз орқали ёзади. Буни Claude ойнасида жонли кўриб турасиз. Алоҳида API калит шарт эмас.
 
-Ulanishlar rasmiy API orqali ishlaydi (Telegram API, Instagram API, WhatsApp Business API), shuning uchun akkauntlar bloklanmaydi.
+Уланишлар расмий API орқали ишлайди (Telegram API, Instagram API, WhatsApp Business API), шунинг учун аккаунтлар блокланмайди.
 
 ---
 
-## ⚡ O'rnatish (1 daqiqa)
+## ⚡ Ўрнатиш (1 дақиқа)
 
-**Kerak:** kompyuter (Windows yoki Mac), [Claude Code](https://claude.com/claude-code) (Claude Pro yoki undan yuqori obuna), Telegram akkaunt. Ixtiyoriy: Instagram Professional akkaunt, WhatsApp Business API raqami.
+**Керак:** компьютер (Windows ёки Mac), [Claude Code](https://claude.com/claude-code) (Claude Pro ёки ундан юқори обуна), Telegram аккаунт. Ихтиёрий: Instagram Professional аккаунт, WhatsApp Business API рақами.
 
-Claude Code'ni oching va shunchaki yozing:
+Claude Code’ни очинг ва шунчаки ёзинг:
 
 ```
 https://github.com/nurbek10y-droid/sotuv-agentlari ni o'rnat
 ```
 
-Claude hammasini o'zi qiladi. Siz faqat ochilgan oynaga **o'z ma'lumotlaringizni** (Telegram kodi va boshqalar) kiritasiz.
+Claude ҳаммасини ўзи қилади. Сиз фақат очилган ойнага **ўз маълумотларингизни** (Telegram коди ва бошқалар) киритасиз.
 
 ---
 
-## 💬 Ishlatish
+## 💬 Ишлатиш
 
-Claude Code'da shu papkani ochib, oddiy so'z bilan yozing:
+Claude Code’да шу папкани очиб, оддий сўз билан ёзинг:
 
-| Yozasiz | Natija |
+| Ёзасиз | Натижа |
 |---|---|
-| `krossovka haqida video qil, 350 ming` | 🎬 Ovozli video tayyor bo'ladi va kanalga joylanadi |
-| `sotuvchini yoq` | 🤝 AI sotuvchi mijozlarga javob bera boshlaydi |
-| `hisobot` | 📊 Kim yozdi, kim qiziqdi, nechta buyurtma |
-| `narxlarni o'zgartir` | ✏️ Sotuvchi yangi narx bilan ishlaydi |
+| `кроссовка ҳақида видео қил, 350 минг` | 🎬 Овозли видео тайёр бўлади ва каналга жойланади |
+| `сотувчини ёқ` | 🤝 AI сотувчи мижозларга жавоб бера бошлайди |
+| `ҳисобот` | 📊 Ким ёзди, ким қизиқди, нечта буюртма |
+| `нархларни ўзгартир` | ✏️ Сотувчи янги нарх билан ишлайди |
 
-## 🔐 Xavfsizlik
-- Kalit, kod va parollar **faqat sizning kompyuteringizda** saqlanadi (`.env`, `.mahalliy/`) va GitHub'ga hech qachon chiqmaydi.
-- AI sotuvchi **hech kimga birinchi bo'lib yozmaydi**, faqat sizga yozganlarga javob beradi. Kontaktlaringizga (do'st, oila) yozmaydi.
-- Siz o'zingiz biror chatga yozsangiz, agent o'sha chatda 12 soat jim turadi.
+## 🔐 Хавфсизлик
+- Калит, код ва пароллар **фақат сизнинг компьютерингизда** сақланади (`.env`, `.mahalliy/`) ва GitHub’га ҳеч қачон чиқмайди.
+- AI сотувчи **ҳеч кимга биринчи бўлиб ёзмайди**, фақат сизга ёзганларга жавоб беради. Контактларингизга (дўст, оила) ёзмайди.
+- Сиз ўзингиз бирор чатга ёзсангиз, агент ўша чатда 12 соат жим туради.
 
 ---
 
 ## 🤖 Claude Code uchun o'rnatish ko'rsatmasi
 
-> Bu bo'lim Claude uchun. Foydalanuvchi "o'rnat" desa, shu qadamlarni bajar.
+> Bu bo'lim Claude uchun. Foydalanuvchi "o'rnat" desa, shu qadamlarni bajar. Foydalanuvchi bilan **o'zbek kirill alifbosida** gaplash.
 
 1. Repo'ni foydalanuvchining hujjatlar papkasiga klonla: `git clone https://github.com/nurbek10y-droid/sotuv-agentlari` (Windows: `%USERPROFILE%\Documents\sotuv-agentlari`, Mac: `~/Documents/sotuv-agentlari`). `git` bo'lmasa, avval o'rnat (Windows: `winget install -e --id Git.Git`, Mac: `xcode-select --install`).
 2. Klonlangan papkadagi `CLAUDE.md` va `.claude/commands/sozlash.md` ni o'qi va `sozlash.md` dagi qadamlarni bajar (Python, kutubxonalar, sozlash oynasi, biznes ma'lumotlari).
-3. Oxirida foydalanuvchiga ayt: *"Keyingi safar Claude Code'da `sotuv-agentlari` papkasini oching. Shunda buyruqlar ishlaydi."*
+3. Oxirida foydalanuvchiga kirillda ayt: *"Кейинги сафар Claude Code’да `sotuv-agentlari` папкасини очинг. Шунда буйруқлар ишлайди."*

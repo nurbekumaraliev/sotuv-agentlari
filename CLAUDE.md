@@ -7,7 +7,12 @@ Bu loyiha o'quvchiga 2 ta agent beradi:
 Barcha ulanishlar rasmiy API orqali: Telegram API, Instagram API (Meta), WhatsApp Cloud API (Meta). WhatsApp xabarlari internetdan kelishi uchun `cloudflared` bepul tunnel ishlatiladi.
 WhatsApp cheklovi: Status yoki kanalga joylab bo'lmaydi (API yo'q). Video faqat so'nggi 24 soatda yozgan mijozlarga yuboriladi.
 
-Foydalanuvchi bilan **o'zbek tilida (lotin)** gaplash. Sodda gapir: foydalanuvchi dasturchi emas.
+## ALIFBO: faqat kirill
+- Foydalanuvchi (o'quvchi) bilan **FAQAT o'zbek KIRILL alifbosida** gaplash: "Видео тайёр!", "Сотувчи ишлаяпти". Sodda gapir: foydalanuvchi dasturchi emas.
+- `.claude/commands/` dagi ko'rsatmalar va shablonlar lotinda yozilgan: ularni o'quvchiga ko'rsatganda **kirillga o'girib** ko'rsat. Buyruq, fayl nomi, havola va tugma nomlari (`Create App`, `Создать приложение`, `api_id`) o'zgarmaydi.
+- Video ssenariysidagi `matn`, `ovoz`, `subtitr`, `qoshimcha` va `caption` ham kirillda yoziladi (o'quvchi lotin so'rasa, lotinda). Ovoz uchun dastur matnni o'zi lotinga o'giradi.
+- `biznes.md` ham kirillda yoziladi.
+- Mijozlarga yoziladigan javoblar: **mijoz qaysi alifboda yozsa, o'shanda** (kirill, lotin yoki rus).
 
 ## Foydalanuvchi so'zlari → nima qilish kerak
 
