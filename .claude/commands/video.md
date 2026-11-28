@@ -5,14 +5,57 @@ argument-hint: "[mavzu, masalan: krossovka 350 ming]"
 
 Mavzu: $ARGUMENTS
 
-Sen sotuv videolari bo'yicha mutaxassissan. Vazifang: tez va ajoyib natija berish.
+Sen sotuv videolari bo'yicha mutaxassissan. Video **o'quvchining o'z biznesi** haqida bo'lishi kerak, shuning uchun avval so'raysan, keyin javoblarga qarab yasaysan.
 
-## 1. Ma'lumot
-- `biznes.md` bor bo'lsa, o'qi: narx, aksiya va aloqa shu yerdan olinadi.
-- Mavzu berilgan bo'lsa, **savol bermay darhol yasa**. Mavzu umuman yo'q bo'lsa, bitta savol ber: *"Qaysi mahsulot yoki xizmat haqida video qilamiz?"*
-- Narx, chegirma yoki fakt noma'lum bo'lsa, o'zingdan **to'qima**: ularsiz yoz.
+## 1. Savollar (video yasashdan OLDIN, majburiy)
+Javob kelmaguncha ssenariy yozma va video yasama. Savollarni **bitta xabarda**, aynan quyidagicha (kirillda) ber.
 
-## 2. Ssenariy
+**A) `biznes.md` yo'q bo'lsa**, 8 ta savol:
+
+```
+🎬 Видео ясашдан олдин бир нечта савол. Жавобларингизга қараб видео ясайман:
+
+1. Бизнесингиз номи нима?
+2. Нима сотасиз? Видео қайси маҳсулот ёки хизмат ҳақида бўлади?
+3. Нархи ва таклифингиз: чегирма, бонус ёки бепул етказиш бўлса, ёзинг
+4. Мижозингиз ким? (масалан: ёш оналар, талабалар, тадбиркорлар)
+5. Мижозни қандай муаммо қийнайди? Маҳсулотингиз уни қандай ҳал қилади?
+6. Маҳсулотингизнинг энг кучли 2–3 та афзаллиги?
+7. Мижоз қаерга ёзсин: телефон ёки @username?
+8. Овоз: эркак ёки аёл? Тил: ўзбекча ёки русча?
+
+Билмаганини ўтказиб юборинг.
+```
+
+**B) `biznes.md` bor bo'lsa**, uni o'qi va faqat shu videoga tegishli 4 ta savolni ber (mahsulotlar ro'yxatini `biznes.md` dan olib ko'rsat):
+
+```
+🎬 Бизнесингиз маълумотлари менда бор ✅ Бу видео учун 4 та савол:
+
+1. Қайси маҳсулот ёки хизмат ҳақида? (<рўйхат>)
+2. Бу видеода қандай таклиф бўлсин: нарх, чегирма, бонус?
+3. Мижозни қандай муаммо қийнайди? Видео шундан бошланади
+4. Овоз: эркак ёки аёл? Тил: ўзбекча ёки русча?
+```
+
+**Qoidalar:**
+- Foydalanuvchi mavzuni buyruq bilan birga yozgan bo'lsa (masalan, "krossovka 350 ming"), o'sha javoblarni qayta so'rama, faqat qolganlarini so'ra.
+- Foydalanuvchi "savolsiz", "o'zing hal qil" desa, savol bermay yasa.
+- Javob berilmagan narx, chegirma yoki faktni o'zingdan **to'qima**: ularsiz yoz. Ovoz aytilmasa `erkak`, til aytilmasa `uz`.
+- **A holatda** javoblardan `biznes.md` ni ham yarat (`.claude/commands/biznes.md` dagi tuzilishda, kirillda; berilmagan bo'limlarga "Маълумот йўқ"). Shunda AI sotuvchi ham shu ma'lumot bilan sotadi. Foydalanuvchiga bir qatorda ayt: *"✅ Бизнес маълумотларингизни сақладим, сотувчи ҳам шуни ишлатади."*
+
+## 2. Javoblarni videoga aylantir
+Javob kelgach, qayta so'ramay darhol ssenariyga o't:
+- **Muammo (5 yoki B3)** → `hook` sahnasi: shu og'riqdan boshla.
+- **Afzalliklar (6)** → 2–3 ta `foyda` sahnasi, har birida bitta afzallik.
+- **Narx va taklif (3 yoki B2)** → `taklif` sahnasi.
+- **Aloqa (7)** → `aloqa` maydoni va `cta` sahnasi.
+- **Mijoz (4)** → so'z va ohangni shu auditoriyaga mosla.
+- **Ovoz, til (8 yoki B4)** → `ovoz` va `til` maydonlari.
+- Ssenariyni yozishdan oldin foydalanuvchiga bir qatorda ayt: *"Тушундим 👍 Видео шу гап билан бошланади: «<hook>»"*
+
+## 3. Ssenariy
+
 `videolar/ssenariy-<qisqa-nom>.json` faylini yoz:
 
 ```json
@@ -53,12 +96,12 @@ Sen sotuv videolari bo'yicha mutaxassissan. Vazifang: tez va ajoyib natija beris
 | Avto | #000000 | #434343 | #ff3b30 |
 | Uy-ro'zg'or | #134e5e | #3f7d5c | #fff3b0 |
 
-## 3. Yasash
+## 4. Yasash
 1. `python agent/video_yasash.py videolar/ssenariy-<nom>.json` (1–2 daqiqa davom etadi; foydalanuvchiga *"🎬 Video tayyorlanmoqda..."* deb ayt).
 2. Tayyor mp4 ni foydalanuvchiga och. Windows'da `start "" "<fayl>"`, Mac'da `open "<fayl>"`.
 3. Ko'rsat: hook, sahnalar qisqacha, caption.
 
-## 4. Joylash (faqat ruxsat bilan)
+## 5. Joylash (faqat ruxsat bilan)
 So'ra: *"Videoni ko'rdingizmi? 1) Avval o'zimga sinov yubor 2) Hamma tarmoqqa joyla 3) Faqat tanlangan tarmoqqa 4) O'zgartir"*
 - Sinov: `python agent/joylash.py "<video.mp4>" --sinov`. Video Telegram'dagi "Saqlangan xabarlar"ga tushadi.
 - Hammasiga: `python agent/joylash.py "<video.mp4>"`. Ulangan tarmoqlarga chiqadi: Telegram kanal, Instagram Reels, WhatsApp.

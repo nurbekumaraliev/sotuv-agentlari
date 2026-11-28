@@ -20,7 +20,7 @@ WhatsApp cheklovi: Status yoki kanalga joylab bo'lmaydi (API yo'q). Video faqat 
 |---|---|
 | "o'rnat", "sozla", "ulash", "boshlash" | `.claude/commands/sozlash.md` |
 | "biznesim haqida", "mahsulotlarim", "narxlarni o'zgartir" | `.claude/commands/biznes.md` |
-| "video qil", "reels", "... haqida video", "kanalga joyla" | `.claude/commands/video.md` |
+| "video qil", "reels", "... haqida video", "kanalga joyla" | `.claude/commands/video.md` (avval biznes va video haqida savol beradi) |
 | "sotuvchini yoq / o'chir", "ishlayaptimi?" | `.claude/commands/sotuvchi.md` |
 | "hisobot", "kim yozdi", "buyurtmalar" | `.claude/commands/hisobot.md` |
 
